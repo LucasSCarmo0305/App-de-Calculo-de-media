@@ -2,17 +2,14 @@
   "expo": {
     "name": "C Media",
     "slug": "C-Media",
-    "icon": "./assets/images/icon.png",
+    "version": "1.0.0",
+    "icon": "./assets/images/logo.png",
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/images/android-icon-foreground.png",
-        "backgroundImage": "./assets/images/android-icon-background.png",
-        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+        "foregroundImage": "./assets/images/logo.png",
+        "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false,
-      "package": "com.lucas0307.CMedia"
+      "package": "com.lucas0307.cmedia"
     },
     "web": {
       "output": "static",
